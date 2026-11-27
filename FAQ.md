@@ -1,11 +1,18 @@
-Q: Is AI involved?
-A: Yes
+**Q: Is AI involved?**  
+A: Yes.
 
-Q: What about Zscript, MBF21, Boom
-A: Not at the moment, DERP relies on known Doom Engine behaviour.
+**Q: What about ZScript, MBF21 and Boom?**  
+A: Not at the moment. DERP relies on known Doom engine behaviour.
 
-Q: Will this Mod, TC, etc work
-A: Does it work with Vanilla Doom - Yes, Is it a Gzdoom Mod - No
+**Q: Will this mod, TC, etc. work?**  
+A: If it works with vanilla Doom:
+- Will it run? Yes (mostly).
+- Will it look good? Maybe.
 
-Q: What about Voxels
-A: Probably not - half the work is based on the sprites
+If it requires GZDoom: No.
+
+**Q: What about voxels / 3D models?**  
+A: Probably not – half the work is based on the sprites.
+
+**Q: Why is everything so dark?**  
+A: Check the F4 settings menu. Fill light and classic lighting are available.
