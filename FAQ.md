@@ -16,3 +16,6 @@ A: Probably not – half the work is based on the sprites.
 
 **Q: Why is everything so dark?**  
 A: Check the F4 settings menu. Fill light and classic lighting are available.
+
+**Q: Why doesn't DERP support all the features of other source ports?**  
+A: This is a one-person hobby project, not a replacement for GZDoom, UZDoom, Crispy Doom or Chocolate Doom.
